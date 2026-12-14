@@ -1,0 +1,9 @@
+{
+  "appId": "com.lugai.padhai",
+  "appName": "Padhai with Lugai",
+  "webDir": "www",
+  "backgroundColor": "#080b1e",
+  "android": {
+    "allowMixedContent": false
+  }
+}

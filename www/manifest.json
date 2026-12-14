@@ -1,0 +1,11 @@
+{
+  "name": "Padhai with Lugai",
+  "short_name": "Lugai",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#080b1e",
+  "theme_color": "#080b1e",
+  "icons": [
+    { "src": "icon.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
